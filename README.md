@@ -144,13 +144,13 @@ Jupyter Notebook         3 repos             ██░░░░░░░░░�
 CSS                      3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.33%
 Blade                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.56%
 Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78%
-Java                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78%
 C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78%
+Java                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78%
 ```
 
 
 
- *Last updated on Sun, 29 Nov 2026 13:01:59 WIB*
+ *Last updated on Mon, 30 Nov 2026 13:43:18 WIB*
 <!--END_SECTION:fun-facts-->
 
 <!-- <br>
