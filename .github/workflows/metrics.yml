@@ -32,7 +32,7 @@ jobs:
               justify-content: center;
             }
       
-            .field {
+            section > .field {
               text-align: center;
               justify-content: center;
             }
