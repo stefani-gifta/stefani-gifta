@@ -10,7 +10,7 @@ h3.field {
  justify-content: center;
 }
 
-.field {
+section &gt; .field {
  text-align: center;
  justify-content: center;
 }</style>
