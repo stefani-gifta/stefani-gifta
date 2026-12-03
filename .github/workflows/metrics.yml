@@ -24,6 +24,18 @@ jobs:
           filename: metrics-base.svg
           repositories_skipped: stefani-gifta, stefani-gifta/stefani-gifta
           committer_message: "💜💜💜💜💜"
+          extras_css: |
+            h1.field,
+            h2.field,
+            h3.field {
+              text-align: center;
+              justify-content: center;
+            }
+      
+            .field {
+              text-align: center;
+              justify-content: center;
+            }
 
       # # 2. Isocalendar
       # - name: Metrics - Isocalendar
