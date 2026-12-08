@@ -49,18 +49,18 @@ My most used language is JavaScript
 JavaScript               12 repos            ████████░░░░░░░░░░░░░░░░░   32.43%
 HTML                     9 repos             ██████░░░░░░░░░░░░░░░░░░░   24.32%
 TypeScript               4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.81%
-Jupyter Notebook         3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.11%
 CSS                      3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.11%
+Jupyter Notebook         3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.11%
 Blade                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.41%
-Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
 ShaderLab                1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
+Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
 C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
 Java                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
 ```
 
 
 
- *Last updated on Mon, 07 Dec 2026 13:43:56 WIB*
+ *Last updated on Tue, 08 Dec 2026 17:06:28 WIB*
 <!--END_SECTION:fun-facts-->
 
 <!--
