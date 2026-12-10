@@ -25,22 +25,22 @@ Visit [my website](https://stefani-gifta.vercel.app/) or connect with me on:
 I'm an afternoon warrior
 
 ```text
-Morning                  109 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.48%
-Daytime                  399 commits         ██████████░░░░░░░░░░░░░░░   38.37%
-Evening                  366 commits         █████████░░░░░░░░░░░░░░░░   35.19%
-Night                    166 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.96%
+Morning                  111 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.65%
+Daytime                  399 commits         ██████████░░░░░░░░░░░░░░░   38.29%
+Evening                  366 commits         █████████░░░░░░░░░░░░░░░░   35.12%
+Night                    166 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.93%
 ```
 
 I'm most productive on Friday
 
 ```text
-Sunday                   157 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.10%
-Monday                   123 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.83%
-Tuesday                  160 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.38%
-Wednesday                155 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.90%
-Thursday                 142 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.65%
-Friday                   190 commits         █████░░░░░░░░░░░░░░░░░░░░   18.27%
-Saturday                 113 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.87%
+Sunday                   157 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.07%
+Monday                   123 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.80%
+Tuesday                  160 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.36%
+Wednesday                155 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.88%
+Thursday                 145 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.92%
+Friday                   190 commits         █████░░░░░░░░░░░░░░░░░░░░   18.23%
+Saturday                 112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.75%
 ```
 
 My most used language is JavaScript
@@ -54,13 +54,13 @@ Jupyter Notebook         3 repos             ██░░░░░░░░░�
 Blade                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.41%
 C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
 Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
-ShaderLab                1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
 Java                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
+ShaderLab                1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
 ```
 
 
 
- *Last updated on Wed, 09 Dec 2026 17:05:43 WIB*
+ *Last updated on Thu, 10 Dec 2026 20:25:39 WIB*
 <!--END_SECTION:fun-facts-->
 
 <!--
