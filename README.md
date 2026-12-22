@@ -52,15 +52,15 @@ TypeScript               4 repos             ███░░░░░░░░�
 Jupyter Notebook         3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.11%
 CSS                      3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.11%
 Blade                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.41%
-C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
-Java                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
 Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
+Java                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
 ShaderLab                1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
+C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70%
 ```
 
 
 
- *Last updated on Mon, 21 Dec 2026 11:25:53 WIB*
+ *Last updated on Tue, 22 Dec 2026 12:50:13 WIB*
 <!--END_SECTION:fun-facts-->
 
 <!--
